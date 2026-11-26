@@ -154662,12 +154662,32 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 111.8081
+      objectReference: {fileID: 0}
+    - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 111.8081
+      objectReference: {fileID: 0}
+    - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.70552945
+      objectReference: {fileID: 0}
+    - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.7086807
+      objectReference: {fileID: 0}
+    - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 172.3
+      value: 172.5
       objectReference: {fileID: 0}
     - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 12.9
+      value: 12.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 64200596767379271, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -90.255
       objectReference: {fileID: 0}
     - target: {fileID: 630524764364868672, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_AnchorMax.y
@@ -154749,14 +154769,18 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4543824642918815381, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4642418936160438800, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_Type
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4642418936160438800, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+      objectReference: {fileID: 21300000, guid: f07c5b89dd1601e47962e4f722a68acf, type: 3}
     - target: {fileID: 4682038458876777053, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -369610,6 +369634,34 @@ PrefabInstance:
     - target: {fileID: 1178531434732701619, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
       propertyPath: m_Name
       value: CanvasPAUSE
+      objectReference: {fileID: 0}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 360218770}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SetLocked2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: SourisLock, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7811325035153070350, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
       propertyPath: m_Pivot.x
