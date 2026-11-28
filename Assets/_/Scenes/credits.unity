@@ -323,7 +323,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 309, y: 174.2}
+  m_AnchoredPosition: {x: 321, y: 151.2}
   m_SizeDelta: {x: 470.4432, y: 213.2657}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &591563193
@@ -732,7 +732,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 339, y: 253}
+  m_AnchoredPosition: {x: 307, y: 230}
   m_SizeDelta: {x: 438.0498, y: 370.8568}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1350189947
@@ -756,8 +756,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "Jessi McMullen\r\nInteractivit\xE9 ludique | 2026\r\nTechniques d'int\xE9gration
-    multim\xE9dias\r\nColl\xE8ge Montmorency\r\n\n[ SON ]\nKubbi \n\n[ VISUELS ]                      
-    \r\nSynty Studios \xB7 Kenney \xB7 Vecteezy.com  \xB7 ImJessilux  \r\n"
+    multim\xE9dias\r\nColl\xE8ge Montmorency\r\n\n[ SON ]\nKubbi \xB7 NickPanek\n\n[
+    VISUELS ]                       \r\nSynty Studios \xB7 Kenney \xB7 Vecteezy.com 
+    \xB7 ImJessilux  \r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4d957fe204537a7419f1802cbd9ae496, type: 2}
   m_sharedMaterial: {fileID: -6664574826705211510, guid: 4d957fe204537a7419f1802cbd9ae496, type: 2}
