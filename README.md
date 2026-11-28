@@ -15,7 +15,7 @@
 | Old paper background cartoon  | Sprites | Vecteezy.com | Vecteezy-License |  <a href="https://www.vecteezy.com/vector-art/48262851-old-paper-background-cartoon-for-your-design-background-event-background" > https://www.vecteezy.com/vector-art/48262851-old-paper-background-cartoon-for-your-design-background-event-background</a>  |
 | Game Item Icon | Sprites package | imjessilux / moi  | License x  |  <a href="" >Source : créé moi même </a>  |
 | Map doodles | Sprites package | imjessilux / moi  | License x  |  <a href="" >Source : créé moi même </a>  |
-| Asset | Type | Auteur | License |  <a href="" > </a>  |
+| Exploration | Chiptune RPG Adventure Theme | Audio | NickPanek |  Pixabay Content License |  <a href="https://pixabay.com/music/video-games-exploration-chiptune-rpg-adventure-theme-336428/" > </a>  |
 | Asset | Type | Auteur | License |  <a href="" > </a>  |
 | Asset | Type | Auteur | License |  <a href="" > </a>  |
 | Asset | Type | Auteur | License |  <a href="" > </a>  |
