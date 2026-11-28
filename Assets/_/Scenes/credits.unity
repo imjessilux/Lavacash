@@ -323,8 +323,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 244.23, y: 150.08}
-  m_SizeDelta: {x: 294.46, y: 213.2657}
+  m_AnchoredPosition: {x: 309, y: 174.2}
+  m_SizeDelta: {x: 470.4432, y: 213.2657}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &591563193
 MonoBehaviour:
@@ -346,10 +346,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "SON\nKubbi \r\n\nOUTILS\nUnity \xB7  CES"
+  m_text: "\n[ POLICE ]\nNermin Kahrimanovic  \xB7  David Jonathan Ross  \xB7 Typofactur\r\n\n[
+    OUTILS ]\nUnity \xB7  CES"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 4d957fe204537a7419f1802cbd9ae496, type: 2}
+  m_sharedMaterial: {fileID: -6664574826705211510, guid: 4d957fe204537a7419f1802cbd9ae496, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -731,8 +732,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 262, y: 150.0771}
-  m_SizeDelta: {x: 438.0498, y: 213.2657}
+  m_AnchoredPosition: {x: 339, y: 253}
+  m_SizeDelta: {x: 438.0498, y: 370.8568}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1350189947
 MonoBehaviour:
@@ -755,12 +756,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "Jessi McMullen\r\nInteractivit\xE9 ludique | 2026\r\nTechniques d'int\xE9gration
-    multim\xE9dias\r\nColl\xE8ge Montmorency\r\n\nVISUELS                       \r\nSynty
-    Studios \xB7 Kenney \xB7 Vecteezy.com  \xB7 ImJessilux  \r\n\nPOLICE\nNermin
-    Kahrimanovic  \xB7  David Jonathan Ross"
+    multim\xE9dias\r\nColl\xE8ge Montmorency\r\n\n[ SON ]\nKubbi \n\n[ VISUELS ]                      
+    \r\nSynty Studios \xB7 Kenney \xB7 Vecteezy.com  \xB7 ImJessilux  \r\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 4d957fe204537a7419f1802cbd9ae496, type: 2}
+  m_sharedMaterial: {fileID: -6664574826705211510, guid: 4d957fe204537a7419f1802cbd9ae496, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -873,7 +873,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -177, y: -120}
+  m_AnchoredPosition: {x: -142, y: -59}
   m_SizeDelta: {x: 158.9297, y: 42.651306}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1537864175
