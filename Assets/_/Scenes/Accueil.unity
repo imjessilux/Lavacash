@@ -170,7 +170,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -428,13 +428,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1973109040}
-  - {fileID: 608429225}
   m_Father: {fileID: 1967787893}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000057329, y: -206.248}
-  m_SizeDelta: {x: 759.056, y: 130.061}
+  m_AnchorMin: {x: 0.35, y: 0.28279144}
+  m_AnchorMax: {x: 0.647, y: 0.5}
+  m_AnchoredPosition: {x: 4.000061, y: -69.248}
+  m_SizeDelta: {x: 7.0560303, y: -143.939}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &446859485
 MonoBehaviour:
@@ -670,11 +669,11 @@ Transform:
   m_GameObject: {fileID: 608429221}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -315.86066, y: -99.20915, z: 0}
-  m_LocalScale: {x: 1.8862363, y: 1.8862363, z: 1.8862363}
+  m_LocalPosition: {x: -159.7547, y: -154.70302, z: 0}
+  m_LocalScale: {x: 0.9546125, y: 0.9546125, z: 0.9546125}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 446859484}
+  m_Father: {fileID: 994750260}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &730106957
 GameObject:
@@ -920,7 +919,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1102,6 +1101,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2083864478}
+  - {fileID: 1807320661}
+  - {fileID: 608429225}
   - {fileID: 1967787893}
   - {fileID: 281403761}
   - {fileID: 457661255}
@@ -1287,13 +1288,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 845098611}
-  - {fileID: 1807320661}
   m_Father: {fileID: 1967787893}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000057329, y: -28.418945}
-  m_SizeDelta: {x: 759.056, y: 130.061}
+  m_AnchorMin: {x: 0.35, y: 0.4}
+  m_AnchorMax: {x: 0.66, y: 0.55}
+  m_AnchoredPosition: {x: -12.5, y: 1.0810547}
+  m_SizeDelta: {x: -47.94397, y: -60.938965}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1119204327
 MonoBehaviour:
@@ -1698,11 +1698,11 @@ Transform:
   m_GameObject: {fileID: 1807320657}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -315.86066, y: -277.0382, z: 0}
-  m_LocalScale: {x: 1.8862363, y: 1.8862363, z: 1.8862363}
+  m_LocalPosition: {x: -159.76807, y: -155.64665, z: 0}
+  m_LocalScale: {x: 0.9546125, y: 0.9546125, z: 0.9546125}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1119204326}
+  m_Father: {fileID: 994750260}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1967787892
 GameObject:
@@ -1834,7 +1834,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1986,7 +1986,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
