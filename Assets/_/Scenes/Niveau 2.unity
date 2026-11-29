@@ -154814,7 +154814,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_fontSize
-      value: 18.75
+      value: 23.35
       objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_margin.w
@@ -239819,7 +239819,7 @@ MonoBehaviour:
   - {fileID: 1142949159}
   - {fileID: 1171431866}
   - {fileID: 1709360706}
-  dureeFaisceau: 5
+  dureeFaisceau: 5.5
   cooldown: 25
   icone: {fileID: 1959263240}
   remplissage: {fileID: 1855620747}
