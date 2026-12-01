@@ -123,6 +123,7 @@ AudioMixerSnapshotController:
     ebd738128e6c7e2419819ee8556f5302: -3732
     0a58ab333c508e8488877d38354bbad8: 0
     1baf3d44cf55a334089fd5d383d3f457: 0.0478
+    6806b755d759aa64e9672f51a6f21dd7: -9.732187
     28e34cb5287093147855ee3cdc1fdf1d: -6947
     3a7a43e5cb141434490dad4766b12b58: 1.8
     a337dfe5ff41312439c980a4e72ecc13: 0
@@ -130,7 +131,7 @@ AudioMixerSnapshotController:
     592ac389b411f394ebc4a46f62998520: 2000
     a4af59baa66614b479d7cae5e2b9476f: 0.108
     3d858e3b346baa34da2fc4d6e067cb6a: 949
-    06eda7defa04180439ea34d375bfcca2: -7.8334866
+    06eda7defa04180439ea34d375bfcca2: -5.1157894
   m_TransitionOverrides: {}
 --- !u!244 &1168899772105217402
 AudioMixerEffectController:
