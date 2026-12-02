@@ -15131,7 +15131,7 @@ MonoBehaviour:
   - {fileID: 129504129}
   - {fileID: 129504128}
   exitActions: []
-  holdTime: 5
+  holdTime: 7
   afterTrigger: 3
   debugLogging: 1
   showHintMaterial: 0
@@ -47397,13 +47397,13 @@ MonoBehaviour:
   Events:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1067892557}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1067892559}
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Play
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -160149,7 +160149,7 @@ MonoBehaviour:
   - {fileID: 892616684}
   - {fileID: 892616685}
   exitActions: []
-  holdTime: 3
+  holdTime: 2.5
   afterTrigger: 3
   debugLogging: 1
   showHintMaterial: 0
@@ -373425,7 +373425,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
       propertyPath: Events.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5326349468974230775, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
       propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
