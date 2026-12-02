@@ -25,8 +25,8 @@
 | The Unknown | Musique | geoffharvey | Pixabay Content License |  <a href="https://pixabay.com/fr/music/construire-des-sc%C3%A8nes-the-unknown-238552/" >https://pixabay.com/fr/music/construire-des-sc%C3%A8nes-the-unknown-238552/ </a>  |
 | Big space wind | Effet sonore | LookingNorth | Pixabay Content License |  <a href="https://pixabay.com/sound-effects/nature-big-space-wind-473692/" >https://pixabay.com/sound-effects/nature-big-space-wind-473692/ </a>  |
 | Fire Wood Burning 02 | Effet sonore | Finnolia | Standard License Soundeffectplus |  <a href="https://www.soundeffectsplus.com/product/fire-wood-burning-02/" >https://www.soundeffectsplus.com/product/fire-wood-burning-02/ </a>  |
-| Asset | Type | Auteur | License |  <a href="" > </a>  |
-| Asset | Type | Auteur | License |  <a href="" > </a>  |
+| Button Click | Effet sonore | freesoundeffects | Pixabay Content License |  <a href="https://pixabay.com/sound-effects/film-special-effects-button-click-289742/" >https://pixabay.com/sound-effects/film-special-effects-button-click-289742/ </a>  |
+| Game UI Confirm Selection Sound #2 | Effet sonore | Vadim_Makes_Sound | Pixabay Content License |  <a href="https://pixabay.com/sound-effects/technology-game-ui-confirm-selection-sound-2-547852/" >https://pixabay.com/sound-effects/technology-game-ui-confirm-selection-sound-2-547852/ </a>  |
 | Asset | Type | Auteur | License |  <a href="" > </a>  |
 | Asset | Type | Auteur | License |  <a href="" > </a>  |
 | Asset | Type | Auteur | License |  <a href="" > </a>  |
