@@ -367,10 +367,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1967787893}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -8.9495, y: 330}
-  m_SizeDelta: {x: 924.4724, y: 188.6097}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: -1.5, y: -229.56}
+  m_SizeDelta: {x: 924.4724, y: 188.60968}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &254208589
 MonoBehaviour:
@@ -671,10 +671,10 @@ RectTransform:
   - {fileID: 1973109040}
   m_Father: {fileID: 1967787893}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.35, y: 0.28279144}
-  m_AnchorMax: {x: 0.647, y: 0.5}
-  m_AnchoredPosition: {x: 4.000061, y: -69.248}
-  m_SizeDelta: {x: 7.0560303, y: -143.939}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1.000061, y: -187.248}
+  m_SizeDelta: {x: 657.056, y: 92.061005}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &446859485
 MonoBehaviour:
@@ -1110,12 +1110,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.54
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -1488,12 +1488,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.54
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -1721,10 +1721,10 @@ RectTransform:
   - {fileID: 845098611}
   m_Father: {fileID: 1967787893}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.35, y: 0.4}
-  m_AnchorMax: {x: 0.66, y: 0.55}
-  m_AnchoredPosition: {x: -12.5, y: 1.0810547}
-  m_SizeDelta: {x: -47.94397, y: -60.938965}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -1.5, y: -26.418945}
+  m_SizeDelta: {x: 630.056, y: 102.061035}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1119204327
 MonoBehaviour:
