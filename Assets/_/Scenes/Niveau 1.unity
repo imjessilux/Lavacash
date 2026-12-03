@@ -326109,7 +326109,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4193559602679141035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_MatchWidthOrHeight
-      value: 0.775
+      value: 0.923
       objectReference: {fileID: 0}
     - target: {fileID: 6591088301071345023, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_Name

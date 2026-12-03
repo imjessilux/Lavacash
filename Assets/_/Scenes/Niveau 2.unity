@@ -155719,7 +155719,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_fontSize
-      value: 25.8
+      value: 23.8
       objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_margin.w
@@ -155823,7 +155823,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4193559602679141035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_MatchWidthOrHeight
-      value: 0.859
+      value: 0.923
       objectReference: {fileID: 0}
     - target: {fileID: 4543824642918815381, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_IsActive
@@ -239181,7 +239181,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1406894001
 RectTransform:
   m_ObjectHideFlags: 0
