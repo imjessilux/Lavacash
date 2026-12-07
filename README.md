@@ -1,3 +1,6 @@
+## Lien Itch.io pour jouer
+<a href="https://imjessilux.itch.io/lavacash"> https://imjessilux.itch.io/lavacash </a>
+
 ## Crédits 
 | Asset         | Type                    | Auteur              |  License   | Source                             |
 | ----------------- |:-----------------------:| -------------------:|  -----------:|    --------------------------------:|
