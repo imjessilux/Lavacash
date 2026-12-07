@@ -1,5 +1,14 @@
 ## Lien Itch.io pour jouer
-<a href="https://imjessilux.itch.io/lavacash"> https://imjessilux.itch.io/lavacash </a>
+<a href="https://imjessilux.itch.io/lavacash"> https://imjessilux.itch.io/lavacash </a>  
+Lavacash est un projet étudiant dévelopé par ImJessilux en 2026, le jeu illustre un pilleur de trésors qui doit survivre dans un monde apocalyptique avec de la lave.
+| Contrôles         |                     |  
+| ----------------- |:-----------------------:|
+| W A S D  | Se déplacer  |
+| Espace  | sauter |
+| E  | Prendre objets  |
+| F   | utiliser le power-up  |
+| ESC  | Mettre le jeu en pause  |
+
 
 ## Crédits 
 | Asset         | Type                    | Auteur              |  License   | Source                             |
