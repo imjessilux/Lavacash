@@ -48329,6 +48329,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8510112637632531903, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50489,6 +50493,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: CountdownTimer, Assembly-CSharp
         m_MethodName: StopTimer
         m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1952624129}
+        m_TargetAssemblyTypeName: Unity.Cinemachine.CinemachineCamera, Unity.Cinemachine
+        m_MethodName: set_enabled
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -53636,7 +53652,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 888963eab8a6d324d8f63ca0977e1dc6, type: 2}
+  targetVariable: {fileID: 0}
   valueMode: 0
   floatValue: 0
   intValue: 0
@@ -62720,7 +62736,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: b766d9316107eb44f8445d98aa06cd19, type: 2}
+  targetVariable: {fileID: 0}
   valueMode: 0
   floatValue: 0
   intValue: 0
@@ -147092,7 +147108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8cf8cb33fee16824d8a90f2dd535c08d, type: 2}
+  targetVariable: {fileID: 0}
   valueMode: 0
   floatValue: 0
   intValue: 0
@@ -159890,7 +159906,7 @@ MonoBehaviour:
   m_CustomShadowLayers: 0
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
-  m_SoftShadowQuality: 0
+  m_SoftShadowQuality: 2
   m_RenderingLayersMask:
     serializedVersion: 0
     m_Bits: 1
@@ -159919,7 +159935,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
-    m_Type: 2
+    m_Type: 1
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -162510,7 +162526,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 412702, guid: 7b30b5ba44201104fba4e71a527b6905, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.3465
+      value: 1.3718143
       objectReference: {fileID: 0}
     - target: {fileID: 412702, guid: 7b30b5ba44201104fba4e71a527b6905, type: 3}
       propertyPath: m_LocalPosition.x
@@ -285472,7 +285488,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 09065d65eecd0dd419a4291768cef71f, type: 2}
+  targetVariable: {fileID: 0}
   valueMode: 0
   floatValue: 0
   intValue: 0
@@ -326439,6 +326455,34 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -65
       objectReference: {fileID: 0}
+    - target: {fileID: 876997468667097035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 876997468667097035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 876997468667097035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -313.7221
+      objectReference: {fileID: 0}
+    - target: {fileID: 876997468667097035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_fontSize
+      value: 28.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_margin.z
+      value: -0.81951904
+      objectReference: {fileID: 0}
+    - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4294967295
@@ -326457,7 +326501,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4193559602679141035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_MatchWidthOrHeight
-      value: 0.923
+      value: 0.864
+      objectReference: {fileID: 0}
+    - target: {fileID: 4193559602679141035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1280
+      objectReference: {fileID: 0}
+    - target: {fileID: 4193559602679141035, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 720
       objectReference: {fileID: 0}
     - target: {fileID: 4236575453476785952, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_Colors.m_PressedColor.b
@@ -326686,6 +326738,18 @@ PrefabInstance:
     - target: {fileID: 8409910899065297607, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_PreserveAspect
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8912562032581840191, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 39.7266
+      objectReference: {fileID: 0}
+    - target: {fileID: 8912562032581840191, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0.000030517578
+      objectReference: {fileID: 0}
+    - target: {fileID: 8912562032581840191, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23.967
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -327044,7 +327108,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 856855023536116596, guid: 98dcb0e30850701488c14a1f27809d38, type: 3}
       propertyPath: m_MatchWidthOrHeight
-      value: 0.54
+      value: 0.792
+      objectReference: {fileID: 0}
+    - target: {fileID: 856855023536116596, guid: 98dcb0e30850701488c14a1f27809d38, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1280
+      objectReference: {fileID: 0}
+    - target: {fileID: 856855023536116596, guid: 98dcb0e30850701488c14a1f27809d38, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 720
       objectReference: {fileID: 0}
     - target: {fileID: 1227462448891640413, guid: 98dcb0e30850701488c14a1f27809d38, type: 3}
       propertyPath: m_Name
@@ -327953,7 +328025,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9014091462762648108, guid: 8eb177e8f1e2234408c63d2bb273a729, type: 3}
       propertyPath: m_MatchWidthOrHeight
-      value: 0.54
+      value: 0.777
+      objectReference: {fileID: 0}
+    - target: {fileID: 9014091462762648108, guid: 8eb177e8f1e2234408c63d2bb273a729, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1280
+      objectReference: {fileID: 0}
+    - target: {fileID: 9014091462762648108, guid: 8eb177e8f1e2234408c63d2bb273a729, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 720
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5437964220302335851, guid: 8eb177e8f1e2234408c63d2bb273a729, type: 3}
