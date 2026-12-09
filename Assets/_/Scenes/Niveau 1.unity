@@ -48197,6 +48197,10 @@ PrefabInstance:
       propertyPath: onResume.m_PersistentCalls.m_Calls.Array.data[5].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 1095491656904063097, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 1178531434732701619, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
       propertyPath: m_Name
       value: CanvasPAUSE
@@ -50409,8 +50413,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 1.349, z: 0}
   m_LocalScale: {x: 6.1796, y: 6.1796, z: 6.1796}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 2049979056}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &219796190
@@ -285828,7 +285831,6 @@ GameObject:
   - component: {fileID: 2049979061}
   - component: {fileID: 2049979060}
   - component: {fileID: 2049979059}
-  - component: {fileID: 2049979058}
   - component: {fileID: 2049979057}
   m_Layer: 0
   m_Name: 'CES ouvre carte '
@@ -285845,12 +285847,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2049979055}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -511.61578, y: -73.94208, z: 0}
+  m_LocalScale: {x: 7.136751, y: 7.136751, z: 7.136751}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 219796189}
+  m_Father: {fileID: 544342798367028891}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2049979057
 MonoBehaviour:
@@ -285867,33 +285869,6 @@ MonoBehaviour:
   targetMode: 1
   target: {fileID: 1601041181}
   operation: 1
---- !u!114 &2049979058
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2049979055}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 021ce74f3be9f4ad2aeff0a1bcb9115d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.InvokeEventsAction
-  Events:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: MouseLock, Assembly-CSharp
-        m_MethodName: SetLocked
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &2049979059
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -285942,7 +285917,6 @@ MonoBehaviour:
   - {fileID: 2049979060}
   actions:
   - {fileID: 2049979059}
-  - {fileID: 2049979058}
   - {fileID: 2049979057}
   exitActions: []
   holdTime: 0
@@ -326485,7 +326459,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_fontSize
-      value: 28.05
+      value: 24.1
       objectReference: {fileID: 0}
     - target: {fileID: 955835934296014421, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_margin.z
@@ -326757,7 +326731,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912562032581840191, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.000030517578
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8912562032581840191, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -326773,6 +326747,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7202674448189703467, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       insertIndex: -1
       addedObject: {fileID: 211338352}
+    - targetCorrespondingSourceObject: {fileID: 4597001314712005120, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+      insertIndex: 0
+      addedObject: {fileID: 2049979056}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7956955555673624028, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
       insertIndex: -1
@@ -326825,6 +326802,11 @@ MonoBehaviour:
           m_StringArgument: go
           m_BoolArgument: 1
         m_CallState: 2
+--- !u!224 &544342798367028891 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 4597001314712005120, guid: 61bc9192194144a4988f8efc62e87314, type: 3}
+  m_PrefabInstance: {fileID: 544342798367028888}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &880312663742762689
 PrefabInstance:
   m_ObjectHideFlags: 0

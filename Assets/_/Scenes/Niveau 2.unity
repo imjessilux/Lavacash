@@ -374831,6 +374831,10 @@ PrefabInstance:
       propertyPath: onResume.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 1095491656904063097, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 1178531434732701619, guid: aa8c6fd1afef2724ca43772d0ff468f4, type: 3}
       propertyPath: m_Name
       value: CanvasPAUSE
